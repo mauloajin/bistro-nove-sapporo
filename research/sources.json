@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "ジビエとワインのお店 Bistro Nove｜札幌すすきの イタリアン",
+    "weeklyHours": {
+      "日曜日の営業時間": "00:00-03:00, 18:00-24:00",
+      "月曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "火曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "水曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "木曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "金曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "土曜日の営業時間": "00:00-03:00, 18:00-24:00"
+    },
+    "source": "https://www.google.com/maps?cid=1735496789091022846",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "ジビエとワインのお店 Bistro Nove｜札幌すすきの イタリアン"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=1735496789091022846",
+    "https://www.hotpepper.jp/strJ003806661/",
+    "https://www.hotpepper.jp/strJ003806661/food/",
+    "https://www.instagram.com/bistro_nove_sapporo/"
+  ],
+  "photoSource": {
+    "folder": "1Qm-XH3VqwqSs-r32QIClHB5zXcrYY-kf",
+    "hero": {
+      "driveId": "1aYWimj-jx3Y0orq8fpRdkqAjiCNQEK4m",
+      "title": "LINE_ALBUM_Bistro Nove_260904_7.jpg",
+      "width": 1280,
+      "height": 1280
+    },
+    "detail": {
+      "driveId": "1dRptmCt22YmYGf4wIIxiQlUWhP2oF5C6",
+      "title": "LINE_ALBUM_Bistro Nove_260904_9.jpg",
+      "width": 1280,
+      "height": 1280
+    }
+  },
+  "omissions": [
+    "お通し500円は税込の明記を確定できず金額不掲載。祝前日3時は週曜日CSV外のため予約確認。"
+  ]
+}
